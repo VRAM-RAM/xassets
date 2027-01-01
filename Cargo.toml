@@ -4,7 +4,7 @@ edition = "2024"
 version = "0.0.1"
 author="Olruix (VRAM-RAM)"
 description = "An asset manager made for my projects."
-license = "CeCILL"
+license = "CECILL-2.1"
 publish = true
 
 [dependencies]
